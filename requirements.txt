@@ -1,0 +1,19 @@
+# CPU and CUDA profiles, Python 3.11
+numpy==2.2.6
+pandas==2.3.2
+scipy==1.16.1
+scikit-learn==1.7.2
+joblib==1.5.2
+threadpoolctl==3.6.0
+catboost==1.2.8
+torch==2.8.0
+transformers==4.55.4
+tokenizers==0.21.4
+safetensors==0.6.2
+huggingface-hub==0.34.4
+regex==2025.9.1
+jupyterlab>=4.4,<5
+ipykernel>=6.29,<8
+nbformat>=5.10,<6
+nbclient>=0.10,<1
+nbconvert>=7.16,<8
